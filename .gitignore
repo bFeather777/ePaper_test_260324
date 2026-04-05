@@ -25,7 +25,7 @@ pico_sdk_import.cmake
 .DS_Store
 Thumbs.db
 
-# --- Python (如果有用到測試腳本) ---
+# --- Python  ---
 __pycache__/
 *.py[cod]
 *$py.class
