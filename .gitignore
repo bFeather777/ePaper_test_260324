@@ -1,0 +1,31 @@
+# --- CMake & Build Directories ---
+build/
+.cache/
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+CMakeCache.txt
+
+# --- Pico SDK Specific ---
+pico_sdk_import.cmake
+*.elf
+*.bin
+*.hex
+*.map
+*.uf2
+*.dis
+
+# --- VS Code & IDE Settings ---
+.vscode/
+.history/
+*.code-workspace
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+
+# --- Python (如果有用到測試腳本) ---
+__pycache__/
+*.py[cod]
+*$py.class
